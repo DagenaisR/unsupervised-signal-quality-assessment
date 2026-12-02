@@ -1,0 +1,25 @@
+====================================================
+          UNSUPERVISED SQA PIPELINE RUN LOG         
+====================================================
+Execution Timestamp: 2026-12-02_16-22-18
+
+--- CONFIGURATION PARAMETERS ---
+  RUN_TIMESTAMP             : 2026-12-02_16-22-18
+  EVAL_MODE                 : training
+  SIGNAL_COLUMN             :  PLETH
+  ONSET_COLUMN              : None
+  FS                        : 250
+  DESIRED_LENGTH            : 100
+  APPLY_FILTER              : True
+  FILTER_LOWCUT             : 0.5
+  FILTER_HIGHCUT            : 8
+  ONSET_WINDOW              : 0.22
+  ONSET_OVERLAP             : 0.14
+  ONSET_THRESHOLD           : 1.5
+  LIBRARY_LABELS            : [1, 1, 1, 1, 1, 1, 1, 1]
+  PSEUDO_LABEL_TOP_PCT      : 40
+  PSEUDO_LABEL_BOTTOM_PCT   : 5
+  RF_MAX_DEPTH              : 10
+  RF_MAX_FEATURES           : 2
+
+====================================================
